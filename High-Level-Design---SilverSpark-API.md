@@ -14,5 +14,4 @@ Silverspark API contains:
 * Velocity (in Game Units per tick on each axis) of each renderable: Vector2f x2
 * Width and height of viewport (in Game Units)
 
-
-
+Silverspark will also receive user input. When Silverspark is created, the user provides call-backs to handle the event. When Silverspark's own call-backs to GLFW are called on, they simply call on the super-application's call-backs to Silverspark.
